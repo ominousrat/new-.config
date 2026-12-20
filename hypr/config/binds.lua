@@ -70,7 +70,25 @@ hl.bind(mainMod .. " + M",          hl.dsp.exec_cmd(launchPrefix .. HARDWARE_MON
 hl.bind(mainMod .. " + C",          hl.dsp.exec_cmd(launchPrefix .. EDITOR))
 hl.bind(mainMod .. " + B",          hl.dsp.exec_cmd(launchPrefix .. BROWSER))
 hl.bind(mainMod .. " + Y",          hl.dsp.exec_cmd(launchPrefix .. BROWSER .. " -e https://www.youtube.de"))
-hl.bind(mainMod .. " + A",          hl.dsp.exec_cmd(launchPrefix .. TERMINAL))
+
+hl.bind(mainMod .. " + A", function()
+    local active = hl.get_active_special_workspace()
+
+    -- already shown: just hide it, leave everything running
+    if active and string.find(active.name, "terminal") then
+        hl.dispatch(hl.dsp.workspace.toggle_special("terminal"))
+        return
+    end
+
+    -- show it on top of the current workspace
+    hl.dispatch(hl.dsp.workspace.toggle_special("terminal"))
+
+    -- start a terminal only if the overlay is empty
+    local ws = hl.get_workspace("special:terminal")
+    if not ws or ws.windows == 0 then
+        hl.dispatch(hl.dsp.exec_cmd(launchPrefix .. TERMINAL))
+    end
+end)
 
 hl.bind(mainMod .. " + D",          hl.dsp.exec_cmd(launchPrefix .. "discord"))
 hl.bind(mainMod .. " + S",          hl.dsp.exec_cmd(launchPrefix .. "spotify"))

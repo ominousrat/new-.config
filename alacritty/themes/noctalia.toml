@@ -1,68 +1,68 @@
 [colors.primary]
-background = '#291d14'
+background = '#292014'
 foreground = '#f3f2f2'
 
 [colors.cursor]
-text = '#291d14'
+text = '#292014'
 cursor = '#f3f2f2'
 
 [colors.vi_mode_cursor]
-text = '#291d14'
-cursor = '#e49d67'
+text = '#292014'
+cursor = '#f9b352'
 
 [colors.search.matches]
-foreground = '#37271b'
-background = '#6688cc'
+foreground = '#372b1b'
+background = '#8af83a'
 
 [colors.search.focused_match]
-foreground = '#37271b'
-background = '#e49d67'
+foreground = '#372b1b'
+background = '#f9b352'
 
 [colors.footer_bar]
-foreground = '#37271b'
-background = '#e8e5e3'
+foreground = '#372b1b'
+background = '#e8e6e3'
 
 [colors.hints.start]
-foreground = '#37271b'
-background = '#dbd470'
+foreground = '#372b1b'
+background = '#e9f83a'
 
 [colors.hints.end]
-foreground = '#37271b'
-background = '#dbd470'
+foreground = '#372b1b'
+background = '#e9f83a'
 
 [colors.selection]
-text = '#b6b2af'
-background = '#37271b'
+text = '#b6b3af'
+background = '#372b1b'
 
 
 [colors.normal]
-black   = '#37271b'
-red     = '#d29f79'
-green   = '#e49d67'
-yellow  = '#dbd470'
-blue    = '#6688cc'
-magenta = '#ecb993'
-cyan    = '#e9e396'
-white   = '#f3f2f2'
+black   = '#372b1b'
+red     = '#c57340'
+green   = '#f9b352'
+yellow  = '#e9f83a'
+blue    = '#8af83a'
+magenta = '#fbc984'
+cyan    = '#ecf680'
+white   = '#b6b3af'
 
 
 [colors.bright]
-black   = '#716861'
-red     = '#d29f79'
-green   = '#e49d67'
-yellow  = '#dbd470'
-blue    = '#6688cc'
-magenta = '#ecb993'
-cyan    = '#e9e396'
+black   = '#716a61'
+red     = '#e8792f'
+green   = '#ffc780'
+yellow  = '#fffeff'
+blue    = '#c7ff9e'
+magenta = '#ffddb2'
+cyan    = '#f3f3f4'
 white   = '#f3f2f2'
 
 
 [colors.dim]
-black   = '#37271b'
-red     = '#d29f79'
-green   = '#e49d67'
-yellow  = '#dbd470'
-blue    = '#6688cc'
-magenta = '#ecb993'
-cyan    = '#e9e396'
-white   = '#f3f2f2'
+black   = '#372b1b'
+red     = '#c57340'
+green   = '#f9b352'
+yellow  = '#e9f83a'
+blue    = '#8af83a'
+magenta = '#fbc984'
+cyan    = '#ecf680'
+white   = '#b6b3af'

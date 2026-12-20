@@ -7,44 +7,44 @@
 /* App-scoped CSS of enabled community GTK extensions; Noctalia maintains this file. */
 @import url("noctalia-extensions.css");
 
-@define-color accent_color #e49d67;
-@define-color accent_bg_color #e49d67;
-@define-color accent_fg_color #251e18;
+@define-color accent_color #f9b352;
+@define-color accent_bg_color #f9b352;
+@define-color accent_fg_color #252018;
 
-@define-color destructive_bg_color #d29f79;
-@define-color destructive_fg_color #251e18;
+@define-color destructive_bg_color #be6d3a;
+@define-color destructive_fg_color #1e1912;
 
-@define-color error_bg_color #d29f79;
-@define-color error_fg_color #251e18;
+@define-color error_bg_color #be6d3a;
+@define-color error_fg_color #1e1912;
 
-@define-color window_bg_color #291d14;
+@define-color window_bg_color #292014;
 @define-color window_fg_color #f3f2f2;
 
-@define-color view_bg_color #291d14;
+@define-color view_bg_color #292014;
 @define-color view_fg_color #f3f2f2;
 
-@define-color headerbar_bg_color #291d14;
+@define-color headerbar_bg_color #292014;
 @define-color headerbar_fg_color #f3f2f2;
 @define-color headerbar_backdrop_color @window_bg_color;
 
-@define-color popover_bg_color #453021;
+@define-color popover_bg_color #372b1b;
 @define-color popover_fg_color #f3f2f2;
 
-@define-color card_bg_color #453021;
+@define-color card_bg_color #372b1b;
 @define-color card_fg_color #f3f2f2;
 
-@define-color dialog_bg_color #291d14;
+@define-color dialog_bg_color #292014;
 @define-color dialog_fg_color #f3f2f2;
 
-@define-color overview_bg_color #453021;
+@define-color overview_bg_color #372b1b;
 @define-color overview_fg_color #f3f2f2;
 
-@define-color sidebar_bg_color #453021;
+@define-color sidebar_bg_color #372b1b;
 @define-color sidebar_fg_color #f3f2f2;
 @define-color sidebar_backdrop_color @window_bg_color;
 @define-color sidebar_border_color @window_bg_color;
 
-@define-color secondary_sidebar_bg_color #291d14;
+@define-color secondary_sidebar_bg_color #292014;
 @define-color secondary_sidebar_fg_color #f3f2f2;
 
 /* Focused selection states */
@@ -60,51 +60,51 @@
 @define-color theme_unfocused_selected_fg_color @accent_fg_color;
 
 :root {
-    --accent-color: #e49d67;
-    --accent-bg-color: #e49d67; 
-    --accent-fg-color: #251e18;
+    --accent-color: #f9b352;
+    --accent-bg-color: #f9b352; 
+    --accent-fg-color: #252018;
 
-    --destructive-bg-color: #d29f79;
-    --destructive-fg-color: #251e18;
+    --destructive-bg-color: #be6d3a;
+    --destructive-fg-color: #1e1912;
 
-    --error-bg-color: #d29f79;
-    --error-fg-color: #251e18;
-    --error-color: #d29f79;
+    --error-bg-color: #be6d3a;
+    --error-fg-color: #1e1912;
+    --error-color: #be6d3a;
 
-    --window-bg-color: #291d14;
+    --window-bg-color: #292014;
     --window-fg-color: #f3f2f2;
 
-    --view-bg-color: #291d14;
+    --view-bg-color: #292014;
     --view-fg-color: #f3f2f2;
 
-    --headerbar-bg-color: #291d14;
+    --headerbar-bg-color: #292014;
     --headerbar-fg-color: #f3f2f2;
     --headerbar-backdrop-color: @window_bg_color;
 
-    --popover-bg-color: #453021;
+    --popover-bg-color: #372b1b;
     --popover-fg-color: #f3f2f2;
 
-    --card-bg-color: #453021;
+    --card-bg-color: #372b1b;
     --card-fg-color: #f3f2f2;
 
-    --dialog-bg-color: #291d14;
+    --dialog-bg-color: #292014;
     --dialog-fg-color: #f3f2f2;
 
-    --overview-bg-color: #453021;
+    --overview-bg-color: #372b1b;
     --overview-fg-color: #f3f2f2;
 
-    --sidebar-bg-color: #453021;
+    --sidebar-bg-color: #372b1b;
     --sidebar-fg-color: #f3f2f2;
     --sidebar-backdrop-color: @window_bg_color;
     --sidebar-border-color: @window_bg_color;
 
-    --warning-bg-color: #1b3464;
-    --warning-fg-color: #e2e4e9;
-    --warning-color: #6688cc;
+    --warning-bg-color: #367c04;
+    --warning-fg-color: #e2fdce;
+    --warning-color: #8af83a;
 
-    --success-color: #dbd470;
-    --success-bg-color: #7e781a;
-    --success-fg-color: #fffeed;
+    --success-color: #e9f83a;
+    --success-bg-color: #727c04;
+    --success-fg-color: #fdffed;
     
     --shade-color: rgba(0, 0, 0, 0.36);
 }
