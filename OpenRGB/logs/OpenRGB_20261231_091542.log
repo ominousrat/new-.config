@@ -1,0 +1,42 @@
+    OpenRGB v1.1
+    Commit:  from 
+    Launched: 20261231_091542
+====================================================================================================
+
+[1         ][Info   ][NetworkClient] Connection attempt failed
+[55        ][Info   ]------------------------------------------------------
+[55        ][Info   ]|               Start device detection               |
+[55        ][Info   ]------------------------------------------------------
+[60        ][Info   ]------------------------------------------------------
+[60        ][Info   ]|             Detecting I2C interfaces               |
+[60        ][Info   ]------------------------------------------------------
+[60        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU SMU 1 (/dev/i2c-3) Device 1002:7590 Subsystem: 1025:188A
+[60        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM aux hw bus 0 (/dev/i2c-8) Device 1002:7590 Subsystem: 1025:188A
+[60        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 2 (/dev/i2c-6) Device 1002:7590 Subsystem: 1025:188A
+[61        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 0 (/dev/i2c-4) Device 1002:7590 Subsystem: 1025:188A
+[61        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU SMU 0 (/dev/i2c-2) Device 1002:7590 Subsystem: 1025:188A
+[61        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM aux hw bus 1 (/dev/i2c-9) Device 1002:7590 Subsystem: 1025:188A
+[61        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c OEM bus (/dev/i2c-7) Device 1002:7590 Subsystem: 1025:188A
+[61        ][Info   ][DetectionManager] Registering I2C interface: AMDGPU DM i2c hw bus 1 (/dev/i2c-5) Device 1002:7590 Subsystem: 1025:188A
+[61        ][Info   ]------------------------------------------------------
+[61        ][Info   ]|               Detecting I2C devices                |
+[61        ][Info   ]------------------------------------------------------
+[61        ][Info   ]------------------------------------------------------
+[61        ][Info   ]|            Detecting I2C DRAM modules              |
+[61        ][Info   ]------------------------------------------------------
+[61        ][Info   ]------------------------------------------------------
+[61        ][Info   ]|               Detecting I2C PCI devices            |
+[61        ][Info   ]------------------------------------------------------
+[61        ][Info   ]------------------------------------------------------
+[61        ][Info   ]|               Detecting HID devices                |
+[61        ][Info   ]------------------------------------------------------
+[162       ][Info   ][DetectionManager] Registering RGB controller B650M AORUS ELITE AX ICE
+[167       ][Info   ]------------------------------------------------------
+[167       ][Info   ]|            Detecting libusb HID devices            |
+[167       ][Info   ]------------------------------------------------------
+[217       ][Info   ]------------------------------------------------------
+[217       ][Info   ]|              Detecting other devices               |
+[217       ][Info   ]------------------------------------------------------
+[226       ][Info   ]------------------------------------------------------
+[226       ][Info   ]|                Detection completed                 |
+[226       ][Info   ]------------------------------------------------------

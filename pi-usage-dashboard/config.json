@@ -1,0 +1,9 @@
+{
+  "rates": {
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.2,
+    "cacheWrite": 5
+  },
+  "modelRates": {}
+}
