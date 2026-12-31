@@ -8,9 +8,7 @@ EDITOR       = "code"
 
 -- Monitors
 MONITOR1 = "DP-1"
-MONITOR2 = "DP-2"
-MONITOR3 = "HDMI-A-1"
-PRIMARY_MONITOR = MONITOR2
+PRIMARY_MONITOR = MONITOR1
 
 -- Workspaces
-NUM_WPM = 3 -- Number of workspaces per monitor (Max 10)
+NUM_WPM = 9 -- Number of workspaces per monitor (Max 10)
